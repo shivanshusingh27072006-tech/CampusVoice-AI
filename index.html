@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b3f">
+  <title>CampusVoice AI — Your Campus, Your Voice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark">CV</div>
+      <div><div class="brand">CampusVoice <span>AI</span></div><div class="subbrand">Your campus. Your language. Your voice.</div></div>
+      <span class="status"><i></i> Demo mode</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">VOICE-FIRST CAMPUS ASSISTANT</div>
+      <h1>Ask your campus.<br><em>In your own voice.</em></h1>
+      <p>Get quick answers to common campus questions in Hindi or English.</p>
+      <div class="language-row">
+        <label for="language">Response language</label>
+        <select id="language"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option></select>
+      </div>
+    </section>
+
+    <section class="assistant-card">
+      <div class="card-head"><div><span class="live-dot"></span> CAMPUS ASSISTANT</div><span class="tag">No API key required</span></div>
+      <div class="mic-wrap">
+        <button id="micBtn" class="mic" aria-label="Start voice input"><span class="mic-icon">🎙</span></button>
+        <div id="micStatus" class="mic-status">Tap the microphone and ask a question</div>
+      </div>
+      <div class="input-row">
+        <input id="question" type="text" placeholder="Try: When are the library hours? / लाइब्रेरी कब खुलती है?">
+        <button id="askBtn" class="ask">Ask</button>
+      </div>
+      <div class="suggestions">
+        <button class="suggestion" data-q="What are the library hours?">Library hours</button>
+        <button class="suggestion" data-q="How can I contact the exam cell?">Exam cell</button>
+        <button class="suggestion" data-q="Where can I find event updates?">Events</button>
+      </div>
+      <div class="answer" aria-live="polite">
+        <div class="answer-label">ASSISTANT RESPONSE</div>
+        <p id="answerText">Hello! नमस्ते! Ask me about campus facilities, exams, admissions or events.</p>
+        <button id="speakBtn" class="speak" disabled>▶ Listen to answer</button>
+      </div>
+      <p class="disclaimer">Demo information only. Replace sample answers with verified information from your institution before real-world use.</p>
+    </section>
+    <footer>Built for SCALER × Flow · CampusVoice AI prototype</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
