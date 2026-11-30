@@ -46,7 +46,7 @@ This is a prototype with sample routing and safe placeholder answers, not a live
 
 ## Team
 - Shivanshu Singh
-- Add other actual team members only if they are part of the submission.
+- Noor Ul Huda
 
 ## License
 MIT
